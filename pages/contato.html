@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com a TechHub">
+  <title>Contato - TechHub</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🛍️</text></svg>">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <!-- ============================================
+       HEADER / NAVEGAÇÃO
+       ============================================ -->
+  
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <!-- Logo -->
+        <a href="../index.html" class="logo">🛍️ TechHub</a>
+        
+        <!-- Menu Hamburguer -->
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        
+        <!-- Navegação -->
+        <nav>
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="../index.html#sobre">Sobre</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Ações do Header -->
+        <div class="header-actions">
+          <div class="cart-icon">
+            🛒
+            <div class="cart-count" style="display: none;">0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================
+       SEÇÃO DE CONTATO
+       ============================================ -->
+  
+  <section class="form-container">
+    <div class="container">
+      <div class="form-box">
+        <h1 class="form-title">Entre em Contato</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 2rem;">
+          Tem alguma dúvida? Estamos aqui para ajudar!
+        </p>
+        
+        <!-- Formulário de Contato -->
+        <form id="contactForm">
+          <!-- Campo Nome -->
+          <div class="form-group">
+            <label for="nome">Nome Completo *</label>
+            <input 
+              type="text" 
+              id="nome" 
+              name="nome"
+              placeholder="Digite seu nome"
+              required
+            >
+            <div class="form-feedback"></div>
+          </div>
+          
+          <!-- Campo Email -->
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email"
+              placeholder="seu@email.com"
+              required
+            >
+            <div class="form-feedback"></div>
+          </div>
+          
+          <!-- Campo Telefone -->
+          <div class="form-group">
+            <label for="telefone">Telefone (opcional)</label>
+            <input 
+              type="tel" 
+              id="telefone" 
+              name="telefone"
+              placeholder="(11) 9999-9999"
+            >
+          </div>
+          
+          <!-- Campo Assunto -->
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; font-family: inherit;">
+              <option value="duvida">Dúvida sobre Produto</option>
+              <option value="entrega">Informação sobre Entrega</option>
+              <option value="reclamacao">Reclamação</option>
+              <option value="sugestao">Sugestão</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+          
+          <!-- Campo Mensagem -->
+          <div class="form-group">
+            <label for="mensagem">Mensagem *</label>
+            <textarea 
+              id="mensagem" 
+              name="mensagem"
+              placeholder="Digite sua mensagem aqui..."
+              required
+            ></textarea>
+            <div class="form-feedback"></div>
+          </div>
+          
+          <!-- Checkbox de Termos -->
+          <div class="form-group" style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem;">
+            <input 
+              type="checkbox" 
+              id="termos" 
+              name="termos"
+              required
+              style="width: 18px; height: 18px; cursor: pointer;"
+            >
+            <label for="termos" style="margin: 0; font-weight: normal;">
+              Concordo em receber respostas por email
+            </label>
+          </div>
+          
+          <!-- Botão Submit -->
+          <button type="submit" class="btn-submit">Enviar Mensagem</button>
+        </form>
+      </div>
+      
+      <!-- Informações de Contato -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem;">
+        <!-- Email -->
+        <div class="form-box" style="text-align: center; padding: 2rem;">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem;">📧</div>
+          <h3>Email</h3>
+          <p style="color: #666;">contato@techhub.com</p>
+        </div>
+        
+        <!-- Telefone -->
+        <div class="form-box" style="text-align: center; padding: 2rem;">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem;">📱</div>
+          <h3>Telefone</h3>
+          <p style="color: #666;">(11) 3000-0000</p>
+        </div>
+        
+        <!-- Endereço -->
+        <div class="form-box" style="text-align: center; padding: 2rem;">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem;">📍</div>
+          <h3>Endereço</h3>
+          <p style="color: #666;">São Paulo, SP - Brasil</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <!-- Sobre -->
+        <div class="footer-section">
+          <h4>Sobre TechHub</h4>
+          <p>Somos uma loja online especializada em tecnologia, eletrônicos e acessórios para o seu estilo de vida moderno.</p>
+        </div>
+        
+        <!-- Links Rápidos -->
+        <div class="footer-section">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="../index.html#sobre">Sobre</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contato -->
+        <div class="footer-section">
+          <h4>Contato</h4>
+          <ul>
+            <li>📧 contato@techhub.com</li>
+            <li>📱 (11) 3000-0000</li>
+            <li>📍 São Paulo, SP</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 TechHub. Todos os direitos reservados. | Desenvolvido com ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       MODAL DO CARRINHO
+       ============================================ -->
+  
+  <div class="cart-modal">
+    <div class="cart-header">
+      <h2>Carrinho</h2>
+      <button class="cart-close">✕</button>
+    </div>
+    
+    <div class="cart-body">
+      <div class="cart-empty">Seu carrinho está vazio</div>
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span>R$ 0,00</span>
+      </div>
+      <button class="btn">Finalizar Compra</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
